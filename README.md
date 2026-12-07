@@ -140,13 +140,14 @@ acta request --url <page> --email you@x.com    # link + email in, PDF out
 Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflow `request.yml`. See `extras/README.md`.
 
 <!-- ACTA:BEGIN -->
-![streak](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/omax404/acta-problemata/main/badges/streak.json) ![editions](https://img.shields.io/badge/editions-16-8a6d3b)
+![streak](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/omax404/acta-problemata/main/badges/streak.json) ![editions](https://img.shields.io/badge/editions-17-8a6d3b)
 
-**Current streak: 5 day(s) · 16 editions issued.**
+**Current streak: 6 day(s) · 17 editions issued.**
 
 ### Recent broadsides
 | Date | № | Domain | Headline | Read | Verify |
 |---|---|---|---|---|---|
+| 2026-12-07 | 17 | Thermal | Pasteurisation Heat Exchanger Thermal Duty Verification | [PDF](docs/gazette/archive/acta-0017.pdf) | [Solution](docs/gazette/solutions/edition-0017.html) |
 | 2026-12-06 | 16 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0016.pdf) | [Solution](docs/gazette/solutions/edition-0016.html) |
 | 2026-12-05 | 15 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0015.pdf) | [Solution](docs/gazette/solutions/edition-0015.html) |
 | 2026-12-04 | 14 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0014.pdf) | [Solution](docs/gazette/solutions/edition-0014.html) |
@@ -160,13 +161,12 @@ Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflo
 | 2026-11-25 | 6 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0006.pdf) | [Solution](docs/gazette/solutions/edition-0006.html) |
 | 2026-11-21 | 5 | Thermal | Pasteurisation Heat Exchanger Thermal Duty Verification | [PDF](docs/gazette/archive/acta-0005.pdf) | [Solution](docs/gazette/solutions/edition-0005.html) |
 | 2026-11-20 | 4 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0004.pdf) | [Solution](docs/gazette/solutions/edition-0004.html) |
-| 2026-11-19 | 3 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0003.pdf) | [Solution](docs/gazette/solutions/edition-0003.html) |
 
 ### December 2026 — domain focus
 ```mermaid
 pie showData title Editions by domain
   "Fluids" : 2
-  "Thermal" : 1
+  "Thermal" : 2
   "Mechanical" : 1
   "Aerospace" : 1
 ```
