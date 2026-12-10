@@ -1,7 +1,7 @@
 {
-  "edition_number": 19,
-  "streak": 8,
-  "last_run_date": "2026-12-09",
+  "edition_number": 20,
+  "streak": 9,
+  "last_run_date": "2026-12-10",
   "history": [
     {
       "edition": 1,
@@ -173,10 +173,19 @@
       "headline": "Mars Climate Orbiter Unit Mismatch Trajectory Impulse",
       "pdf": "docs/gazette/archive/acta-0019.pdf",
       "solution": "solutions/edition-0019.html"
+    },
+    {
+      "edition": 20,
+      "date": "2026-12-10",
+      "id": "bank-pompage",
+      "domain": "Fluids",
+      "headline": "Pumping Line Head Loss Exceeds Operating Margin",
+      "pdf": "docs/gazette/archive/acta-0020.pdf",
+      "solution": "solutions/edition-0020.html"
     }
   ],
   "seen": {
-    "bank-pompage": "2026-12-06",
+    "bank-pompage": "2026-12-10",
     "bank-echangeur": "2026-12-07",
     "bank-fuite-air": "2026-12-08",
     "bank-mco-unites": "2026-12-09"
