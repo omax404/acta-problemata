@@ -140,13 +140,14 @@ acta request --url <page> --email you@x.com    # link + email in, PDF out
 Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflow `request.yml`. See `extras/README.md`.
 
 <!-- ACTA:BEGIN -->
-![streak](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/omax404/acta-problemata/main/badges/streak.json) ![editions](https://img.shields.io/badge/editions-21-8a6d3b)
+![streak](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/omax404/acta-problemata/main/badges/streak.json) ![editions](https://img.shields.io/badge/editions-22-8a6d3b)
 
-**Current streak: 10 day(s) · 21 editions issued.**
+**Current streak: 11 day(s) · 22 editions issued.**
 
 ### Recent broadsides
 | Date | № | Domain | Headline | Read | Verify |
 |---|---|---|---|---|---|
+| 2026-12-12 | 22 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0022.pdf) | [Solution](docs/gazette/solutions/edition-0022.html) |
 | 2026-12-11 | 21 | Thermal | Pasteurisation Heat Exchanger Thermal Duty Verification | [PDF](docs/gazette/archive/acta-0021.pdf) | [Solution](docs/gazette/solutions/edition-0021.html) |
 | 2026-12-10 | 20 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0020.pdf) | [Solution](docs/gazette/solutions/edition-0020.html) |
 | 2026-12-09 | 19 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0019.pdf) | [Solution](docs/gazette/solutions/edition-0019.html) |
@@ -160,14 +161,13 @@ Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflo
 | 2026-11-30 | 11 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0011.pdf) | [Solution](docs/gazette/solutions/edition-0011.html) |
 | 2026-11-29 | 10 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0010.pdf) | [Solution](docs/gazette/solutions/edition-0010.html) |
 | 2026-11-28 | 9 | Thermal | Pasteurisation Heat Exchanger Thermal Duty Verification | [PDF](docs/gazette/archive/acta-0009.pdf) | [Solution](docs/gazette/solutions/edition-0009.html) |
-| 2026-11-27 | 8 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0008.pdf) | [Solution](docs/gazette/solutions/edition-0008.html) |
 
 ### December 2026 — domain focus
 ```mermaid
 pie showData title Editions by domain
   "Fluids" : 3
   "Thermal" : 3
-  "Mechanical" : 2
+  "Mechanical" : 3
   "Aerospace" : 2
 ```
 <!-- ACTA:END -->
