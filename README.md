@@ -140,13 +140,14 @@ acta request --url <page> --email you@x.com    # link + email in, PDF out
 Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflow `request.yml`. See `extras/README.md`.
 
 <!-- ACTA:BEGIN -->
-![streak](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/omax404/acta-problemata/main/badges/streak.json) ![editions](https://img.shields.io/badge/editions-23-8a6d3b)
+![streak](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/omax404/acta-problemata/main/badges/streak.json) ![editions](https://img.shields.io/badge/editions-24-8a6d3b)
 
-**Current streak: 12 day(s) · 23 editions issued.**
+**Current streak: 1 day(s) · 24 editions issued.**
 
 ### Recent broadsides
 | Date | № | Domain | Headline | Read | Verify |
 |---|---|---|---|---|---|
+| 2026-12-15 | 24 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0024.pdf) | [Solution](docs/gazette/solutions/edition-0024.html) |
 | 2026-12-13 | 23 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0023.pdf) | [Solution](docs/gazette/solutions/edition-0023.html) |
 | 2026-12-12 | 22 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0022.pdf) | [Solution](docs/gazette/solutions/edition-0022.html) |
 | 2026-12-11 | 21 | Thermal | Pasteurisation Heat Exchanger Thermal Duty Verification | [PDF](docs/gazette/archive/acta-0021.pdf) | [Solution](docs/gazette/solutions/edition-0021.html) |
@@ -160,12 +161,11 @@ Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflo
 | 2026-12-03 | 13 | Thermal | Pasteurisation Heat Exchanger Thermal Duty Verification | [PDF](docs/gazette/archive/acta-0013.pdf) | [Solution](docs/gazette/solutions/edition-0013.html) |
 | 2026-12-02 | 12 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0012.pdf) | [Solution](docs/gazette/solutions/edition-0012.html) |
 | 2026-11-30 | 11 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0011.pdf) | [Solution](docs/gazette/solutions/edition-0011.html) |
-| 2026-11-29 | 10 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0010.pdf) | [Solution](docs/gazette/solutions/edition-0010.html) |
 
 ### December 2026 — domain focus
 ```mermaid
 pie showData title Editions by domain
-  "Fluids" : 3
+  "Fluids" : 4
   "Thermal" : 3
   "Mechanical" : 3
   "Aerospace" : 3
