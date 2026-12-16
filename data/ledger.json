@@ -222,9 +222,9 @@
     {
       "edition": 25,
       "date": "2026-12-16",
-      "id": "bank-echangeur",
-      "domain": "Thermal",
-      "headline": "Pasteurisation Heat Exchanger Thermal Duty Verification",
+      "id": "bank-fuite-air",
+      "domain": "Mechanical",
+      "headline": "Compressed Air Network Orifice Leak Cost Estimation",
       "pdf": "docs/gazette/archive/acta-0025.pdf",
       "solution": "solutions/edition-0025.html"
     }
@@ -232,7 +232,7 @@
   "seen": {
     "bank-pompage": "2026-12-15",
     "bank-echangeur": "2026-12-16",
-    "bank-fuite-air": "2026-12-12",
+    "bank-fuite-air": "2026-12-16",
     "bank-mco-unites": "2026-12-13"
   }
 }

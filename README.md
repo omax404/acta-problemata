@@ -147,7 +147,7 @@ Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflo
 ### Recent broadsides
 | Date | № | Domain | Headline | Read | Verify |
 |---|---|---|---|---|---|
-| 2026-12-16 | 25 | Thermal | Pasteurisation Heat Exchanger Thermal Duty Verification | [PDF](docs/gazette/archive/acta-0025.pdf) | [Solution](docs/gazette/solutions/edition-0025.html) |
+| 2026-12-16 | 25 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0025.pdf) | [Solution](docs/gazette/solutions/edition-0025.html) |
 | 2026-12-15 | 24 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0024.pdf) | [Solution](docs/gazette/solutions/edition-0024.html) |
 | 2026-12-13 | 23 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0023.pdf) | [Solution](docs/gazette/solutions/edition-0023.html) |
 | 2026-12-12 | 22 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0022.pdf) | [Solution](docs/gazette/solutions/edition-0022.html) |
@@ -166,8 +166,8 @@ Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflo
 ```mermaid
 pie showData title Editions by domain
   "Fluids" : 4
-  "Thermal" : 4
-  "Mechanical" : 3
+  "Mechanical" : 4
+  "Thermal" : 3
   "Aerospace" : 3
 ```
 <!-- ACTA:END -->
