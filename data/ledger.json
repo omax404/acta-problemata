@@ -1,7 +1,7 @@
 {
-  "edition_number": 24,
-  "streak": 1,
-  "last_run_date": "2026-12-15",
+  "edition_number": 25,
+  "streak": 2,
+  "last_run_date": "2026-12-16",
   "history": [
     {
       "edition": 1,
@@ -218,11 +218,20 @@
       "headline": "Pumping Line Head Loss Exceeds Operating Margin",
       "pdf": "docs/gazette/archive/acta-0024.pdf",
       "solution": "solutions/edition-0024.html"
+    },
+    {
+      "edition": 25,
+      "date": "2026-12-16",
+      "id": "bank-echangeur",
+      "domain": "Thermal",
+      "headline": "Pasteurisation Heat Exchanger Thermal Duty Verification",
+      "pdf": "docs/gazette/archive/acta-0025.pdf",
+      "solution": "solutions/edition-0025.html"
     }
   ],
   "seen": {
     "bank-pompage": "2026-12-15",
-    "bank-echangeur": "2026-12-11",
+    "bank-echangeur": "2026-12-16",
     "bank-fuite-air": "2026-12-12",
     "bank-mco-unites": "2026-12-13"
   }
