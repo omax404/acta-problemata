@@ -1,7 +1,7 @@
 {
-  "edition_number": 29,
-  "streak": 6,
-  "last_run_date": "2026-12-20",
+  "edition_number": 30,
+  "streak": 7,
+  "last_run_date": "2026-12-21",
   "history": [
     {
       "edition": 1,
@@ -263,12 +263,21 @@
       "headline": "Compressed Air Network Orifice Leak Cost Estimation",
       "pdf": "docs/gazette/archive/acta-0029.pdf",
       "solution": "solutions/edition-0029.html"
+    },
+    {
+      "edition": 30,
+      "date": "2026-12-21",
+      "id": "bank-mco-unites",
+      "domain": "Aerospace",
+      "headline": "Mars Climate Orbiter Unit Mismatch Trajectory Impulse",
+      "pdf": "docs/gazette/archive/acta-0030.pdf",
+      "solution": "solutions/edition-0030.html"
     }
   ],
   "seen": {
     "bank-pompage": "2026-12-18",
     "bank-echangeur": "2026-12-19",
     "bank-fuite-air": "2026-12-20",
-    "bank-mco-unites": "2026-12-17"
+    "bank-mco-unites": "2026-12-21"
   }
 }
