@@ -140,13 +140,14 @@ acta request --url <page> --email you@x.com    # link + email in, PDF out
 Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflow `request.yml`. See `extras/README.md`.
 
 <!-- ACTA:BEGIN -->
-![streak](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/omax404/acta-problemata/main/badges/streak.json) ![editions](https://img.shields.io/badge/editions-30-8a6d3b)
+![streak](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/omax404/acta-problemata/main/badges/streak.json) ![editions](https://img.shields.io/badge/editions-31-8a6d3b)
 
-**Current streak: 7 day(s) · 30 editions issued.**
+**Current streak: 8 day(s) · 31 editions issued.**
 
 ### Recent broadsides
 | Date | № | Domain | Headline | Read | Verify |
 |---|---|---|---|---|---|
+| 2026-12-22 | 31 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0031.pdf) | [Solution](docs/gazette/solutions/edition-0031.html) |
 | 2026-12-21 | 30 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0030.pdf) | [Solution](docs/gazette/solutions/edition-0030.html) |
 | 2026-12-20 | 29 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0029.pdf) | [Solution](docs/gazette/solutions/edition-0029.html) |
 | 2026-12-19 | 28 | Thermal | Pasteurisation Heat Exchanger Thermal Duty Verification | [PDF](docs/gazette/archive/acta-0028.pdf) | [Solution](docs/gazette/solutions/edition-0028.html) |
@@ -160,12 +161,11 @@ Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflo
 | 2026-12-10 | 20 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0020.pdf) | [Solution](docs/gazette/solutions/edition-0020.html) |
 | 2026-12-09 | 19 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0019.pdf) | [Solution](docs/gazette/solutions/edition-0019.html) |
 | 2026-12-08 | 18 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0018.pdf) | [Solution](docs/gazette/solutions/edition-0018.html) |
-| 2026-12-07 | 17 | Thermal | Pasteurisation Heat Exchanger Thermal Duty Verification | [PDF](docs/gazette/archive/acta-0017.pdf) | [Solution](docs/gazette/solutions/edition-0017.html) |
 
 ### December 2026 — domain focus
 ```mermaid
 pie showData title Editions by domain
-  "Fluids" : 5
+  "Fluids" : 6
   "Mechanical" : 5
   "Aerospace" : 5
   "Thermal" : 4
