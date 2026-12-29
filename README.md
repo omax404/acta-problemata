@@ -140,13 +140,14 @@ acta request --url <page> --email you@x.com    # link + email in, PDF out
 Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflow `request.yml`. See `extras/README.md`.
 
 <!-- ACTA:BEGIN -->
-![streak](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/omax404/acta-problemata/main/badges/streak.json) ![editions](https://img.shields.io/badge/editions-37-8a6d3b)
+![streak](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/omax404/acta-problemata/main/badges/streak.json) ![editions](https://img.shields.io/badge/editions-38-8a6d3b)
 
-**Current streak: 14 day(s) · 37 editions issued.**
+**Current streak: 15 day(s) · 38 editions issued.**
 
 ### Recent broadsides
 | Date | № | Domain | Headline | Read | Verify |
 |---|---|---|---|---|---|
+| 2026-12-29 | 38 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0038.pdf) | [Solution](docs/gazette/solutions/edition-0038.html) |
 | 2026-12-28 | 37 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0037.pdf) | [Solution](docs/gazette/solutions/edition-0037.html) |
 | 2026-12-27 | 36 | Thermal | Pasteurisation Heat Exchanger Thermal Duty Verification | [PDF](docs/gazette/archive/acta-0036.pdf) | [Solution](docs/gazette/solutions/edition-0036.html) |
 | 2026-12-26 | 35 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0035.pdf) | [Solution](docs/gazette/solutions/edition-0035.html) |
@@ -160,14 +161,13 @@ Web form: `docs/request.html` -> Cloudflare Worker (`extras/worker/`) -> workflo
 | 2026-12-18 | 27 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0027.pdf) | [Solution](docs/gazette/solutions/edition-0027.html) |
 | 2026-12-17 | 26 | Aerospace | Mars Climate Orbiter Unit Mismatch Trajectory Impulse | [PDF](docs/gazette/archive/acta-0026.pdf) | [Solution](docs/gazette/solutions/edition-0026.html) |
 | 2026-12-16 | 25 | Mechanical | Compressed Air Network Orifice Leak Cost Estimation | [PDF](docs/gazette/archive/acta-0025.pdf) | [Solution](docs/gazette/solutions/edition-0025.html) |
-| 2026-12-15 | 24 | Fluids | Pumping Line Head Loss Exceeds Operating Margin | [PDF](docs/gazette/archive/acta-0024.pdf) | [Solution](docs/gazette/solutions/edition-0024.html) |
 
 ### December 2026 — domain focus
 ```mermaid
 pie showData title Editions by domain
   "Fluids" : 7
   "Mechanical" : 7
+  "Aerospace" : 7
   "Thermal" : 6
-  "Aerospace" : 6
 ```
 <!-- ACTA:END -->
