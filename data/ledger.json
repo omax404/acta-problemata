@@ -1,7 +1,7 @@
 {
-  "edition_number": 40,
-  "streak": 17,
-  "last_run_date": "2026-12-31",
+  "edition_number": 41,
+  "streak": 18,
+  "last_run_date": "2027-01-01",
   "history": [
     {
       "edition": 1,
@@ -362,12 +362,21 @@
       "headline": "Pasteurisation Heat Exchanger Thermal Duty Verification",
       "pdf": "docs/gazette/archive/acta-0040.pdf",
       "solution": "solutions/edition-0040.html"
+    },
+    {
+      "edition": 41,
+      "date": "2027-01-01",
+      "id": "bank-fuite-air",
+      "domain": "Mechanical",
+      "headline": "Compressed Air Network Orifice Leak Cost Estimation",
+      "pdf": "docs/gazette/archive/acta-0041.pdf",
+      "solution": "solutions/edition-0041.html"
     }
   ],
   "seen": {
     "bank-pompage": "2026-12-30",
     "bank-echangeur": "2026-12-31",
-    "bank-fuite-air": "2026-12-28",
+    "bank-fuite-air": "2027-01-01",
     "bank-mco-unites": "2026-12-29"
   }
 }
